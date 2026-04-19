@@ -1,0 +1,26 @@
+# GitHub Advanced Analyzer Pro - Requirements
+
+# Core dependencies
+requests>=2.28.0
+PyGithub>=1.59.0  # Optional: for real GitHub API integration
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Web UI
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Utilities
+python-dateutil>=2.8.0
+
+# Development/Testing (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+pylint>=2.16.0
+mypy>=0.990
+
+# Documentation (optional)
+sphinx>=5.3.0
